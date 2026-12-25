@@ -1,0 +1,82 @@
+{
+  "id": "o-credor-incompassivo",
+  "ordem": 3,
+  "trilha": {
+    "id": "trilha-01-essenciais",
+    "ordem": 1,
+    "nome": "Trilha Inicial — Essenciais para Edificação"
+  },
+  "titulo": "O Credor Incompassivo",
+  "forma": "narrativa",
+  "evangelho": "Mateus",
+  "capitulo": "Mt 18",
+  "referenciaCompleta": "Mt 18:21-35",
+  "paralelos": [],
+  "linkBiblia": "https://www.bible.com/pt/bible/1608/MAT.18.ARA",
+  "buscandoRevelacao": {
+    "instrucao": "Leia Mateus 18:21-35 na sua Bíblia (ARA) antes de abrir os blocos abaixo.",
+    "perguntas": [
+      "Compare o tamanho das duas dívidas da história: por que Jesus colocou uma desproporção tão absurda entre elas?",
+      "O que muda no coração quando lembramos primeiro do perdão que recebemos antes de tentar perdoar quem nos feriu?"
+    ]
+  },
+  "enredoEm1Minuto": "Pedro pergunta quantas vezes deve perdoar, e Jesus conta sobre um rei que perdoa a um servo uma dívida impagável de dez mil talentos. Logo depois, esse mesmo servo encontra um conservo que lhe devia apenas cem denários, o sufoca e o lança na prisão. Ao saber disso, o rei o chama de servo malvado e o entrega aos verdugos até pagar tudo.",
+  "ancora": {
+    "pergunta": "Qual é a raiz verdadeira da nossa capacidade de perdoar um irmão?",
+    "resposta": "Quem reconhece a dívida impagável que Deus lhe perdoou encontra graça para perdoar de coração a dívida menor do irmão.",
+    "versiculos": [
+      {
+        "referencia": "Mt 18:32-33 (ARA, SBB)",
+        "texto": "Servo malvado, perdoei-te aquela dívida toda porque me suplicaste; não devias tu, igualmente, compadecer-te do teu conservo, como também eu me compadeci de ti?"
+      }
+    ]
+  },
+  "kerigma": "O Rei já teve compaixão radical de nós e cancelou uma dívida que jamais poderíamos quitar em mil vidas. O perdão nasce da misericórdia recebida do Pai, não de um esforço frio.",
+  "didake": "Recusar guardar rancor ou cobranças intermináveis e perdoar de coração o irmão e o cônjuge, vivendo como quem foi imensamente perdoado.",
+  "cenaPista": "Um homem recém-perdoado de dez mil talentos sai e sufoca um colega por causa de cem denários.",
+  "situacoesDeConversa": [
+    {
+      "id": "credor-incompassivo-ressentimento-irmao",
+      "areaDaVida": "Relacionamento entre Irmãos",
+      "areaSlug": "relacionamento-entre-irmaos",
+      "dores": [
+        "perdao",
+        "magoa",
+        "ressentimento",
+        "ofensa",
+        "conflito"
+      ],
+      "falaDoIrmao": "Eu até cumprimento o irmão no domingo, mas não consigo engolir o que ele falou de mim naquela reunião. Se eu deixar passar assim, parece que ele saiu ganhando.",
+      "porqueIlumina": "Mostra com lucidez que reter a dívida não protege a pessoa ferida — aprisiona o próprio coração e desconecta da graça recebida de Cristo.",
+      "ganchoComGraca": "Dói muito quando alguém da própria casa nos machuca assim, e não quero diminuir sua dor. Só queria lembrar com você do servo perdoado de Mateus 18: olhar primeiro pro quanto Jesus pagou por nós ajuda a soltar essa cobrança?",
+      "parabolasRelacionadas": [
+        "o-filho-prodigo",
+        "o-fariseu-e-o-publicano"
+      ]
+    },
+    {
+      "id": "credor-incompassivo-lista-casamento",
+      "areaDaVida": "Família",
+      "areaSlug": "familia",
+      "dores": [
+        "casamento",
+        "perdao",
+        "magoa",
+        "conjuge",
+        "cobranca"
+      ],
+      "falaDoIrmao": "A cada discussão em casa eu acabo trazendo à tona coisas de anos atrás. Sei que já pedimos desculpa, mas quando me sinto injustiçado, a lista volta toda.",
+      "porqueIlumina": "Perdoar não é arquivar a promissória para cobrar na próxima briga; é cancelar o débito lembrando a compaixão diária que recebemos.",
+      "ganchoComGraca": "No casamento a gente é tentado mesmo a guardar comprovante de erro antigo… Lembro de Mateus 18: o rei não deixou a dívida em stand-by, ele cancelou. O que você acha que te impede de rasgar essa notinha hoje diante de Deus?",
+      "parabolasRelacionadas": [
+        "a-casa-sobre-a-rocha",
+        "o-bom-samaritano"
+      ]
+    }
+  ],
+  "ganchosComGraca": [
+    "Na parábola de Mateus 18, o problema começou quando o servo esqueceu do tamanho do perdão que tinha acabado de receber. A gente pode lembrar disso juntos em oração?",
+    "Perdoar não é fingir que não doeu — é entregar a cobrança nas mãos do Rei que já quitou a nossa conta."
+  ],
+  "cuidadoPastoral": "Nunca use esta parábola para silenciar vítimas de abuso ou negar a necessidade de conversa honesta, arrependimento e limites saudáveis. Perdoar no coração não obriga a fingir que o pecado não aconteceu ou que não há consequências a tratar em paz."
+}

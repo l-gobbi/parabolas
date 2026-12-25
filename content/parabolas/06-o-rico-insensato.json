@@ -1,0 +1,86 @@
+{
+  "id": "o-rico-insensato",
+  "ordem": 6,
+  "trilha": {
+    "id": "trilha-01-essenciais",
+    "ordem": 1,
+    "nome": "Trilha Inicial — Essenciais para Edificação"
+  },
+  "titulo": "O Rico Insensato",
+  "forma": "narrativa",
+  "evangelho": "Lucas",
+  "capitulo": "Lc 12",
+  "referenciaCompleta": "Lc 12:13-21",
+  "paralelos": [],
+  "linkBiblia": "https://www.bible.com/pt/bible/1608/LUK.12.ARA",
+  "buscandoRevelacao": {
+    "instrucao": "Leia Lucas 12:13-21 na sua Bíblia (ARA) antes de abrir os blocos abaixo.",
+    "perguntas": [
+      "Onde aparece o pecado do homem rico: no fato de ter boa colheita ou no que ele planejou fazer com ela?",
+      "Na prática, o que significa ser 'rico para com Deus' na sua semana hoje?"
+    ]
+  },
+  "enredoEm1Minuto": "Um homem pede a Jesus que resolva uma briga de herança, e Jesus alerta contra a avareza contando a história de um proprietário cuja terra deu colheita extraordinária. Em vez de compartilhar ou depender de Deus, o homem decide derrubar seus celeiros, construir maiores e descansar garantindo anos de folga. Naquela mesma noite, Deus lhe diz que sua alma seria pedida e pergunta para quem ficaria tudo o que acumulou.",
+  "ancora": {
+    "pergunta": "Por que Jesus chama de insensato quem só vive para acumular bens?",
+    "resposta": "Porque a vida não consiste na abundância de bens; quem acumula só para si esquece que o tempo pertence a Deus e empobrece diante Dele.",
+    "versiculos": [
+      {
+        "referencia": "Lc 12:15 (ARA, SBB)",
+        "texto": "Tende cuidado e guardai-vos de toda e qualquer avareza; porque a vida de um homem não consiste na abundância dos bens que ele possui."
+      },
+      {
+        "referencia": "Lc 12:21 (ARA, SBB)",
+        "texto": "Assim é o que entesoura para si mesmo e não é rico para com Deus."
+      }
+    ]
+  },
+  "kerigma": "Nossa vida e nossa segurança verdadeira não vêm da conta cheia nem de celeiros maiores, mas de pertencermos a Deus, que sustenta hoje e para a eternidade.",
+  "didake": "Trabalhar com diligência sem fazer do dinheiro o centro da paz, recusando a ilusão do 'depois eu sirvo', e usar o que Deus prospera com generosidade para o Reino e os irmãos.",
+  "cenaPista": "Depois de uma safra imensa, um fazendeiro planeja derrubar seus celeiros para construir maiores e se aposentar sossegado, mas morre naquela mesma noite.",
+  "situacoesDeConversa": [
+    {
+      "id": "rico-insensato-adiar-entrega",
+      "areaDaVida": "Trabalho e Economia",
+      "areaSlug": "trabalho-e-economia",
+      "dores": [
+        "dinheiro",
+        "estabilidade",
+        "trabalho",
+        "ansiedade",
+        "materialismo"
+      ],
+      "falaDoIrmao": "Eu quero me envolver mais no grupo caseiro e ter mais tempo com Deus, mas só vou conseguir desacelerar quando quitar o apartamento e juntar uma reserva tranquila.",
+      "porqueIlumina": "Expõe a armadilha de adiar a vida com Deus para quando os celeiros estiverem cheios, como se a paz estivesse no patrimônio e não no Pai.",
+      "ganchoComGraca": "Planejar as contas com juízo é sabedoria, mas às vezes o celeiro vira promessa de paz que nunca chega… Lembro de Lucas 12: como seria viver já hoje 'rico para com Deus' mesmo enquanto você ainda organiza as finanças?",
+      "parabolasRelacionadas": [
+        "o-semeador",
+        "a-casa-sobre-a-rocha"
+      ]
+    },
+    {
+      "id": "rico-insensato-prosperidade-egoista",
+      "areaDaVida": "Velha e Nova Maneira de Viver",
+      "areaSlug": "velha-e-nova-maneira",
+      "dores": [
+        "avareza",
+        "dinheiro",
+        "conforto",
+        "generosidade",
+        "materialismo"
+      ],
+      "falaDoIrmao": "Graças a Deus esse ano entrou um dinheiro extra no negócio. Já pensei em trocar o carro, reformar a área de lazer e blindar mais as aplicações pro futuro.",
+      "porqueIlumina": "Sem condenar a bênção material, redireciona a pergunta de 'como expandir meu conforto?' para 'como administrar isso como rico para com Deus?'.",
+      "ganchoComGraca": "Que bênção ver seu trabalho rendendo bem! Sabe o que sempre me provoca em Lucas 12? Quando Deus multiplicou a colheita daquele homem, ele não perguntou ao Senhor o que fazer com ela. Você já orou perguntando como o Senhor quer abençoar alguém com parte disso?",
+      "parabolasRelacionadas": [
+        "o-bom-samaritano",
+        "os-talentos"
+      ]
+    }
+  ],
+  "ganchosComGraca": [
+    "Na parábola do Rico Insensato, o erro não foi colher bem — foi dizer 'minha colheita, meus celeiros, minha alma' sem lembrar de Deus nem do próximo.",
+    "Trabalhar e poupar é prudência; o risco é achar que o dinheiro compra amanhã ou paz."
+  ],
+  "cuidadoPastoral": "Não condene quem trabalha duro ou busca equilíbrio financeiro responsável para sustentar a família. O alvo de Jesus é a avareza e a falsa segurança centrada no 'eu', nunca a mordomia prudente."
+}

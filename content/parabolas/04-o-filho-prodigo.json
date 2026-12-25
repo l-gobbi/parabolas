@@ -1,0 +1,82 @@
+{
+  "id": "o-filho-prodigo",
+  "ordem": 4,
+  "trilha": {
+    "id": "trilha-01-essenciais",
+    "ordem": 1,
+    "nome": "Trilha Inicial — Essenciais para Edificação"
+  },
+  "titulo": "O Filho Pródigo",
+  "forma": "narrativa",
+  "evangelho": "Lucas",
+  "capitulo": "Lc 15",
+  "referenciaCompleta": "Lc 15:11-32",
+  "paralelos": [],
+  "linkBiblia": "https://www.bible.com/pt/bible/1608/LUK.15.ARA",
+  "buscandoRevelacao": {
+    "instrucao": "Leia Lucas 15:11-32 na sua Bíblia (ARA) antes de abrir os blocos abaixo.",
+    "perguntas": [
+      "O que mais te chama atenção na reação do pai quando avista o filho mais novo ainda longe?",
+      "Em quais momentos você se vê parecendo mais com o filho mais novo — e em quais se parece mais com o mais velho?"
+    ]
+  },
+  "enredoEm1Minuto": "O filho mais novo exige sua parte da herança, desperdiça tudo longe de casa e acaba passando fome com os porcos. Quando cai em si e volta disposto a ser tratado como empregado, o pai o avista de longe, corre, o abraça, o beija e faz festa. O filho mais velho, porém, fica indignado do lado de fora, reclamando de sua fidelidade sem alegria — e o pai sai também para chamá-lo para dentro.",
+  "ancora": {
+    "pergunta": "Como é o coração do Pai para quem se arrepende e volta para casa?",
+    "resposta": "O Pai espera, corre ao encontro, abraça e festeja quem volta — e chama também os que estão frios dentro de casa a partilhar Sua alegria.",
+    "versiculos": [
+      {
+        "referencia": "Lc 15:20 (ARA, SBB)",
+        "texto": "Vinha ele ainda longe, quando seu pai o avistou, e, compadecido dele, correndo, o abraçou, e beijou."
+      }
+    ]
+  },
+  "kerigma": "O Pai não recebe o arrependido como empregado em período de experiência, mas corre ao encontro dele e o restaura como filho amado, alegrando-se com quem estava perdido e voltou.",
+  "didake": "Voltar imediatamente ao Pai em arrependimento honesto (sem tentar negociar mérito) e rejeitar o espírito ressentido do irmão mais velho, celebrando quando Deus derrama graça sobre outros.",
+  "cenaPista": "Um pai vê o filho retornando de longe em farrapos, corre para abraçá-lo e manda preparar festa, enquanto o irmão que nunca saiu fica emburrado do lado de fora.",
+  "situacoesDeConversa": [
+    {
+      "id": "filho-prodigo-vergonha-voltar",
+      "areaDaVida": "Porta",
+      "areaSlug": "porta",
+      "dores": [
+        "culpa",
+        "vergonha",
+        "arrependimento",
+        "afastamento",
+        "recomeço"
+      ],
+      "falaDoIrmao": "Eu pisei feio na bola nesses últimos meses. Quero voltar a andar perto de Deus e dos irmãos, mas sinto que primeiro preciso melhorar umas coisas pra não chegar tão sem moral.",
+      "porqueIlumina": "Quebra a lógica religiosa de 'se consertar para ser aceito': o filho pródigo voltou ainda fedendo a porco, e o pai não esperou o banho para abraçá-lo.",
+      "ganchoComGraca": "Eu entendo esse peso da vergonha, dá vontade mesmo de se esconder. Mas lembra de Lucas 15? O pai correu até o filho antes mesmo de ele terminar o discurso. E se você não precisasse se arrumar primeiro para voltar pro abraço Dele hoje?",
+      "parabolasRelacionadas": [
+        "o-fariseu-e-o-publicano",
+        "o-bom-pastor"
+      ]
+    },
+    {
+      "id": "filho-prodigo-irmao-mais-velho",
+      "areaDaVida": "Relacionamento entre Irmãos",
+      "areaSlug": "relacionamento-entre-irmaos",
+      "dores": [
+        "inveja",
+        "comparacao",
+        "orgulho",
+        "justica",
+        "festa"
+      ],
+      "falaDoIrmao": "Fico meio incomodado… eu estou aqui firme há anos servindo sem aprontar, e quando alguém apronta tudo e volta, todo mundo vibra e abraça como se nunca tivesse acontecido nada.",
+      "porqueIlumina": "Expõe com carinho o coração do irmão mais velho: servir ao Pai como empregado que acha que merece aplauso, em vez de desfrutar da alegria da graça.",
+      "ganchoComGraca": "Obrigado pela sinceridade, é muito fácil nosso coração escorregar praí. Lembra que no fim de Lucas 15 o pai também saiu da festa pra conversar com o irmão mais velho? Como você acha que o Pai tá falando com você agora?",
+      "parabolasRelacionadas": [
+        "o-fariseu-e-o-publicano",
+        "o-credor-incompassivo"
+      ]
+    }
+  ],
+  "ganchosComGraca": [
+    "O pai de Lucas 15 não deixou o filho no quintal esperando provar serviço: ele correu, abraçou e deu anel de filho. Será que não estamos servindo como empregados quando somos filhos?",
+    "Quando alguém volta para o Pai, a reação natural da casa é festa — não desconfiança."
+  ],
+  "cuidadoPastoral": "Não use a graça do Pai para minimizar o arrependimento verdadeiro nem para transformar a cena do irmão mais velho numa crítica dura a irmãos cansados. O próprio pai saiu com ternura para falar com os dois filhos."
+}

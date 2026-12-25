@@ -1,0 +1,82 @@
+{
+  "id": "o-fariseu-e-o-publicano",
+  "ordem": 5,
+  "trilha": {
+    "id": "trilha-01-essenciais",
+    "ordem": 1,
+    "nome": "Trilha Inicial — Essenciais para Edificação"
+  },
+  "titulo": "O Fariseu e o Publicano",
+  "forma": "narrativa",
+  "evangelho": "Lucas",
+  "capitulo": "Lc 18",
+  "referenciaCompleta": "Lc 18:9-14",
+  "paralelos": [],
+  "linkBiblia": "https://www.bible.com/pt/bible/1608/LUK.18.ARA",
+  "buscandoRevelacao": {
+    "instrucao": "Leia Lucas 18:9-14 na sua Bíblia (ARA) antes de abrir os blocos abaixo.",
+    "perguntas": [
+      "Na oração do fariseu, ele realmente está falando com Deus ou fazendo um relatório sobre si mesmo comparado aos outros?",
+      "Por que Jesus diz que o publicano desceu para casa justificado, mesmo sem listar nenhuma boa obra?"
+    ]
+  },
+  "enredoEm1Minuto": "Dois homens sobem ao templo para orar. O fariseu, em pé, agradece por não ser pecador como os outros e exibe seus jejuns e dízimos. O publicano, à distância, mal ousa levantar os olhos ao céu, bate no peito e pede misericórdia como pecador. Jesus conclui que foi o publicano — e não o fariseu — quem voltou para casa justificado diante de Deus.",
+  "ancora": {
+    "pergunta": "Quem volta justificado da presença de Deus?",
+    "resposta": "Não quem se apoia nos próprios méritos comparando-se aos outros, mas quem reconhece sua necessidade e clama por misericórdia.",
+    "versiculos": [
+      {
+        "referencia": "Lc 18:13-14 (ARA, SBB)",
+        "texto": "O publicano, estando em pé, longe, não ousava nem ainda levantar os olhos ao céu, mas batia no peito, dizendo: Ó Deus, sê propício a mim, pecador! Digo-vos que este desceu justificado para sua casa."
+      }
+    ]
+  },
+  "kerigma": "Deus justifica pela Sua misericórdia gratuita o pecador arrependido que se humilha diante Dele — e não por comparação moral ou currículo religioso.",
+  "didake": "Abandonar a régua de superioridade e comparação com irmãos e apresentar-se a Deus com transparência e humildade, mesmo após semanas difíceis.",
+  "cenaPista": "No templo, um homem religioso elogia a si mesmo agradecendo por não ser igual ao outro, enquanto o cobrador de impostos nem ergue os olhos e só pede misericórdia.",
+  "situacoesDeConversa": [
+    {
+      "id": "fariseu-publicano-superioridade-moral",
+      "areaDaVida": "Velha e Nova Maneira de Viver",
+      "areaSlug": "velha-e-nova-maneira",
+      "dores": [
+        "orgulho",
+        "comparacao",
+        "julgamento",
+        "critica",
+        "justica-propria"
+      ],
+      "falaDoIrmao": "Eu tento manter minhas coisas em ordem, leio a Bíblia, não falto… mas olho pro jeito desleixado de alguns irmãos e confesso que não entendo como conseguem se chamar de discípulos.",
+      "porqueIlumina": "Convida a olhar para o perigo sutil da justiça própria: até obediências reais (jejum, dízimo) azedam quando viram base de desprezo pelo irmão.",
+      "ganchoComGraca": "Quando a gente se esforça pra andar certo, é muito fácil começar a se medir pelos outros — já me peguei nisso várias vezes. Pensei na oração de Lucas 18: a nossa paz diante de Deus vem da nossa disciplina ou da misericórdia Dele?",
+      "parabolasRelacionadas": [
+        "o-filho-prodigo",
+        "o-bom-samaritano"
+      ]
+    },
+    {
+      "id": "fariseu-publicano-indigno-de-orar",
+      "areaDaVida": "Relacionamento com Deus",
+      "areaSlug": "relacionamento-com-deus",
+      "dores": [
+        "culpa",
+        "oracao",
+        "vergonha",
+        "queda",
+        "indignidade"
+      ],
+      "falaDoIrmao": "Minha semana foi péssima, perdi a paciência, fui negligente… hoje nem consigo abrir a boca pra orar porque me sinto um hipócrita.",
+      "porqueIlumina": "Lembra que a oração que Deus mais ouve não é a de quem teve semana impecável, mas o clamor curto e honesto de quem reconhece precisar de misericórdia.",
+      "ganchoComGraca": "Justamente numa semana assim a gente acha que precisa esperar ficar 'bonzinho' pra orar… Mas o publicano de Lucas 18 não levou currículo nenhum, só disse 'Deus, tem misericórdia de mim', e saiu perdoado. Quer fazer essa oração curtinha comigo agora?",
+      "parabolasRelacionadas": [
+        "o-filho-prodigo",
+        "o-amigo-importuno"
+      ]
+    }
+  ],
+  "ganchosComGraca": [
+    "Na parábola de Lucas 18, a oração mais curta e honesta foi a que desceu justificada. Às vezes a gente só precisa voltar ao simples: 'Senhor, tem misericórdia de mim'.",
+    "O risco da caminhada madura não é só cair, é achar que já subiu de degrau acima dos irmãos."
+  ],
+  "cuidadoPastoral": "Não aponte o dedo chamando o irmão de 'fariseu' — isso costuma fazer o próprio conselheiro repetir a atitude do fariseu ('ainda bem que não sou orgulhoso como ele'). Inclua-se sempre na mesma necessidade de graça."
+}

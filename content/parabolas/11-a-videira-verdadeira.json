@@ -1,0 +1,82 @@
+{
+  "id": "a-videira-verdadeira",
+  "ordem": 11,
+  "trilha": {
+    "id": "trilha-01-essenciais",
+    "ordem": 1,
+    "nome": "Trilha Inicial — Essenciais para Edificação"
+  },
+  "titulo": "A Videira Verdadeira",
+  "forma": "figura",
+  "evangelho": "João",
+  "capitulo": "Jo 15",
+  "referenciaCompleta": "Jo 15:1-8",
+  "paralelos": [],
+  "linkBiblia": "https://www.bible.com/pt/bible/1608/JHN.15.ARA",
+  "buscandoRevelacao": {
+    "instrucao": "Leia João 15:1-8 na sua Bíblia (ARA) antes de abrir os blocos abaixo.",
+    "perguntas": [
+      "Um ramo faz força para produzir uvas ou apenas permanece unido à videira deixando a seiva correr?",
+      "Qual é a diferença entre ser podado pelo Pai para dar mais fruto e ser cortado fora?"
+    ]
+  },
+  "enredoEm1Minuto": "Jesus apresenta a Si mesmo como a videira verdadeira, Seu Pai como o agricultor e os discípulos como os ramos. O agricultor limpa (poda) o ramo que já produz para que dê ainda mais fruto. Separado da videira, nenhum ramo pode fazer coisa alguma; mas quem permanece em Cristo e guarda Suas palavras dá muito fruto naturalmente.",
+  "ancora": {
+    "pergunta": "Como o discípulo pode dar fruto verdadeiro e duradouro?",
+    "resposta": "Permanecendo unido a Cristo como o ramo à videira, pois separados Dele nada podemos fazer.",
+    "versiculos": [
+      {
+        "referencia": "Jo 15:5 (ARA, SBB)",
+        "texto": "Eu sou a videira, vós, os ramos. Quem permanece em mim, e eu, nele, esse dá muito fruto; porque sem mim nada podeis fazer."
+      }
+    ]
+  },
+  "kerigma": "Cristo é a própria fonte da vida e da seiva espiritual. A fecundidade não nasce do nosso esforço heroico longe Dele, mas da comunhão viva e da união real com Jesus.",
+  "didake": "Permanecer em Cristo diariamente — na Palavra, na oração e na obediência amorosa — e aceitar a poda do Pai como cuidado para mais fruto, não como rejeição.",
+  "cenaPista": "Uma videira viva com seus ramos: o agricultor poda os que frutificam para darem mais, e os separados da planta secam por não terem seiva.",
+  "situacoesDeConversa": [
+    {
+      "id": "videira-ativismo-exausto",
+      "areaDaVida": "Relacionamento com Deus",
+      "areaSlug": "relacionamento-com-deus",
+      "dores": [
+        "exausto",
+        "ativismo",
+        "fruto",
+        "cansaco",
+        "forca-propria"
+      ],
+      "falaDoIrmao": "Eu estou me virando em dez pra dar conta do serviço, das visitas, de ajudar todo mundo… e quanto mais faço, mais seco e sem alegria eu fico.",
+      "porqueIlumina": "Aponta o erro de tentar fabricar uvas na própria força sem seiva: o fruto vem de permanecer na Videira antes de se multiplicar em atividade.",
+      "ganchoComGraca": "Dá pra ouvir o quanto você tem se doado de verdade… Lembro de João 15: ramo nenhum segura a uva fazendo força sozinho, ele só fica ligado à seiva. Onde você sente que precisa voltar a descansar em Jesus esta semana?",
+      "parabolasRelacionadas": [
+        "o-amigo-importuno",
+        "o-semeador"
+      ]
+    },
+    {
+      "id": "videira-poda-como-rejeicao",
+      "areaDaVida": "Velha e Nova Maneira de Viver",
+      "areaSlug": "velha-e-nova-maneira",
+      "dores": [
+        "poda",
+        "dor",
+        "correcao",
+        "rejeicao",
+        "perda"
+      ],
+      "falaDoIrmao": "Perdi aquela porta no trabalho e ainda levei uma correção dura de um irmão… estou começando a achar que Deus desistiu de mim e está me deixando de lado.",
+      "porqueIlumina": "Na figura de João 15, o agricultor poda exatamente o ramo que está vivo e dando fruto — a dor do corte pode ser cuidado amoroso, não abandono.",
+      "ganchoComGraca": "Quando a gente passa por uma perda e uma correção juntas, dói mesmo e confunde a cabeça. Em João 15, o Pai só poda o ramo que Ele ama e vê frutificando. E se esse corte não for rejeição, mas preparo para um fruto mais maduro?",
+      "parabolasRelacionadas": [
+        "o-bom-pastor",
+        "a-casa-sobre-a-rocha"
+      ]
+    }
+  ],
+  "ganchosComGraca": [
+    "Separados Dele nada podemos fazer — isso não é uma bronca, é um alívio! A gente não precisa ser a videira, só ramo unido a Ele.",
+    "Um agricultor não desperdiça tempo podando galho morto: a poda é sinal de que o Pai vê vida e quer mais fruto."
+  ],
+  "cuidadoPastoral": "Não use 'é só poda de Deus' de forma fria para invalidar o luto de um irmão em dor profunda. Primeiro chore e escute com ele; depois ofereça a esperança de João 15 com delicadeza."
+}

@@ -1,0 +1,88 @@
+{
+  "id": "o-bom-pastor",
+  "ordem": 12,
+  "trilha": {
+    "id": "trilha-01-essenciais",
+    "ordem": 1,
+    "nome": "Trilha Inicial — Essenciais para Edificação"
+  },
+  "titulo": "O Bom Pastor",
+  "forma": "figura",
+  "evangelho": "João",
+  "capitulo": "Jo 10",
+  "referenciaCompleta": "Jo 10:1-18",
+  "paralelos": [
+    "Jo 10:27-28"
+  ],
+  "linkBiblia": "https://www.bible.com/pt/bible/1608/JHN.10.ARA",
+  "buscandoRevelacao": {
+    "instrucao": "Leia João 10:1-18 (e vv. 27-28) na sua Bíblia (ARA) antes de abrir os blocos abaixo.",
+    "perguntas": [
+      "Como Jesus descreve a diferença entre o Bom Pastor e o mercenário quando o lobo chega?",
+      "De que jeito as ovelhas aprendem a reconhecer a voz do Pastor no meio de tantas outras vozes?"
+    ]
+  },
+  "enredoEm1Minuto": "Jesus compara a Si mesmo tanto à porta do aprisco quanto ao Bom Pastor. Ele chama Suas ovelhas pelo nome, vai adiante delas e dá a própria vida em favor delas — ao contrário do ladrão, que vem para matar, roubar e destruir, e do mercenário, que foge quando vê o lobo. As ovelhas conhecem a voz do Pastor e O seguem.",
+  "ancora": {
+    "pergunta": "Quem cuida de nós e guia nossos passos mesmo no meio do perigo?",
+    "resposta": "Jesus, o Bom Pastor, que nos conhece pelo nome, dá a vida pelas ovelhas e nos conduz pela Sua voz.",
+    "versiculos": [
+      {
+        "referencia": "Jo 10:11 (ARA, SBB)",
+        "texto": "Eu sou o bom pastor. O bom pastor dá a vida pelas ovelhas."
+      },
+      {
+        "referencia": "Jo 10:27 (ARA, SBB)",
+        "texto": "As minhas ovelhas ouvem a minha voz; eu as conheço, e elas me seguem."
+      }
+    ]
+  },
+  "kerigma": "Não somos números perdidos nem ovelhas abandonadas: temos um Pastor que conhece cada uma pelo nome, não foge quando o lobo aparece e entregou voluntariamente a própria vida por nós.",
+  "didake": "Aprender a silenciar vozes estranhas para ouvir e seguir a voz do Pastor nas Escrituras e em comunhão, recusando liderar ou depender como mercenários.",
+  "cenaPista": "Um pastor chama as ovelhas pelo nome e caminha à frente delas, dando a própria vida quando o lobo aparece, enquanto o empregado contratado foge.",
+  "situacoesDeConversa": [
+    {
+      "id": "bom-pastor-muitas-vozes",
+      "areaDaVida": "Relacionamento com Deus",
+      "areaSlug": "relacionamento-com-deus",
+      "dores": [
+        "confusao",
+        "decisao",
+        "medo",
+        "direcao",
+        "ansiedade"
+      ],
+      "falaDoIrmao": "Eu estou com uma decisão grande pra tomar e cada pessoa diz uma coisa diferente — rede social, família, trabalho… fico com medo de não saber ouvir a voz de Deus.",
+      "porqueIlumina": "Traz paz sobre o discernimento: as ovelhas reconhecem a voz do Pastor pela convivência calma com Ele, não por adivinhação ansiosa.",
+      "ganchoComGraca": "Quando tem barulho demais em volta a gente trava mesmo… Em João 10 Jesus diz que conhece você pelo nome e vai à frente das ovelhas. Se a gente baixasse o volume das outras vozes hoje, o que a Palavra já deixou claro?",
+      "parabolasRelacionadas": [
+        "a-videira-verdadeira",
+        "a-casa-sobre-a-rocha"
+      ]
+    },
+    {
+      "id": "bom-pastor-inseguranca-cuidado",
+      "areaDaVida": "Porta",
+      "areaSlug": "porta",
+      "dores": [
+        "inseguranca",
+        "solidao",
+        "medo",
+        "abandono",
+        "vulnerabilidade"
+      ],
+      "falaDoIrmao": "Quando a doença e os problemas apertaram, bateu uma sensação forte de estar sozinho, como se Deus tivesse me deixado me virar sozinho nessa.",
+      "porqueIlumina": "Responde ao medo do abandono com o contraste central de João 10: o mercenário foge no aperto, mas o Bom Pastor fica até dar a própria vida.",
+      "ganchoComGraca": "É muito doloroso atravessar uma fase dessas se sentindo sozinho. Quero te lembrar de João 10: Jesus não é um mercenário que corre quando o lobo chega — Ele é o Bom Pastor que deu a vida por você e te chama pelo nome. Posso estar mais perto de você nessa semana?",
+      "parabolasRelacionadas": [
+        "o-filho-prodigo",
+        "a-casa-sobre-a-rocha"
+      ]
+    }
+  ],
+  "ganchosComGraca": [
+    "Na figura do Bom Pastor, Jesus não toca as ovelhas com chicote por trás — Ele chama pelo nome e vai adiante delas.",
+    "Quando o lobo aparece, o mercenário some, mas o Bom Pastor já mostrou até onde vai por nós."
+  ],
+  "cuidadoPastoral": "Não sugira que ouvir a voz de Deus significa dispensar o conselho sábio dos irmãos e da Escritura, nem reduza 'ouvir a voz' a impressões subjetivas isoladas. A voz do Pastor sempre ecoa Sua Palavra."
+}

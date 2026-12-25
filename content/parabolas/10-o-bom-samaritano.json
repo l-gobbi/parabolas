@@ -1,0 +1,82 @@
+{
+  "id": "o-bom-samaritano",
+  "ordem": 10,
+  "trilha": {
+    "id": "trilha-01-essenciais",
+    "ordem": 1,
+    "nome": "Trilha Inicial — Essenciais para Edificação"
+  },
+  "titulo": "O Bom Samaritano",
+  "forma": "narrativa",
+  "evangelho": "Lucas",
+  "capitulo": "Lc 10",
+  "referenciaCompleta": "Lc 10:25-37",
+  "paralelos": [],
+  "linkBiblia": "https://www.bible.com/pt/bible/1608/LUK.10.ARA",
+  "buscandoRevelacao": {
+    "instrucao": "Leia Lucas 10:25-37 na sua Bíblia (ARA) antes de abrir os blocos abaixo.",
+    "perguntas": [
+      "Como Jesus inverteu a pergunta do intérprete da lei — de 'quem é o meu próximo?' para 'quem se fez próximo?'",
+      "O que custou concretamente ao samaritano parar e cuidar daquele homem ferido?"
+    ]
+  },
+  "enredoEm1Minuto": "Um intérprete da lei pergunta a Jesus quem é o seu próximo, tentando justificar a si mesmo. Jesus narra que um homem caiu em mãos de salteadores e ficou semimorto na estrada. Um sacerdote e um levita o viram e passaram pelo outro lado. Um samaritano — desprezado pelos judeus — parou, teve compaixão, tratou suas feridas, o levou numa hospedaria e arcou com todos os custos.",
+  "ancora": {
+    "pergunta": "Quem realmente age como próximo segundo Jesus?",
+    "resposta": "Quem não passa ao largo diante da dor alheia, mas se move em compaixão concreta com seu tempo, cuidado e recursos.",
+    "versiculos": [
+      {
+        "referencia": "Lc 10:36-37 (ARA, SBB)",
+        "texto": "Qual destes três te parece ter sido o próximo do homem que caiu nas mãos dos salteadores? Respondeu-lhe o intérprete da lei: O que usou de misericórdia para com ele. Então, lhe disse: Vai e procede tu de igual modo."
+      }
+    ]
+  },
+  "kerigma": "O próprio Deus olhou para nós feridos à beira da estrada e não passou ao largo: em Cristo Ele desceu até nossa miséria, nos acolheu e pagou o preço da nossa cura.",
+  "didake": "Deixar de limitar o amor ao nosso círculo confortável ou à nossa agenda e se fazer próximo com misericórdia prática para quem o Senhor coloca no caminho.",
+  "cenaPista": "Um homem espancado fica caído na estrada; dois líderes religiosos passam pelo lado oposto, mas um estrangeiro desprezado para, enfaixa as feridas e paga a hospedaria.",
+  "situacoesDeConversa": [
+    {
+      "id": "bom-samaritano-pressa-agenda",
+      "areaDaVida": "Relacionamento entre Irmãos",
+      "areaSlug": "relacionamento-entre-irmaos",
+      "dores": [
+        "pressa",
+        "indiferenca",
+        "agenda",
+        "servico",
+        "omissao"
+      ],
+      "falaDoIrmao": "Eu percebi que aquele irmão estava mal na reunião, mas minha semana está tão corrida, cheia de compromisso da própria igreja, que pensei: depois alguém liga pra ele.",
+      "porqueIlumina": "Mostra que o sacerdote e o levita provavelmente tinham compromissos religiosos reais — mas a misericórdia concreta pediu interromper o plano para amar.",
+      "ganchoComGraca": "É muito fácil a gente passar batido achando que 'outra pessoa ajuda', até servindo na igreja… Pensei no bom samaritano: amar quase sempre bagunça um pouco a agenda. Dá pra mandar uma mensagem simples de cinco minutos pra ele ainda hoje?",
+      "parabolasRelacionadas": [
+        "os-talentos",
+        "o-rico-insensato"
+      ]
+    },
+    {
+      "id": "bom-samaritano-preconceito-diferente",
+      "areaDaVida": "Igreja e Missão",
+      "areaSlug": "igreja-e-missao",
+      "dores": [
+        "preconceito",
+        "distancia",
+        "diferenca",
+        "compaixao",
+        "acolhimento"
+      ],
+      "falaDoIrmao": "Aquele vizinho pensa tudo diferente de nós, vive num mundo totalmente oposto… acho difícil construir qualquer ponte ou ajudar quando ele está apertado.",
+      "porqueIlumina": "Jesus escolhe justamente um samaritano para quebrar as barreiras culturais e mostrar que a compaixão verdadeira atravessa rótulos e diferenças.",
+      "ganchoComGraca": "A gente tende mesmo a ficar só perto de quem pensa igual… É forte ver que em Lucas 10 a ponte foi feita justamente entre mundos opostos. Qual seria um gesto simples de próximo com ele, sem precisar discutir tudo?",
+      "parabolasRelacionadas": [
+        "o-fariseu-e-o-publicano",
+        "o-semeador"
+      ]
+    }
+  ],
+  "ganchosComGraca": [
+    "Na parábola de Lucas 10, Jesus mudou a pergunta de 'quem merece ser meu próximo?' para 'como eu posso me tornar próximo de quem está ferido agora?'.",
+    "O amor bíblico quase sempre tem óleo, atadura e algum imprevisto no horário."
+  ],
+  "cuidadoPastoral": "Não reduza a parábola a um ativismo exaustivo que culpa o irmão por não salvar todo mundo ao mesmo tempo. Amar com sabedoria significa atender a necessidade real que Deus colocou no caminho, com o que você tem."
+}

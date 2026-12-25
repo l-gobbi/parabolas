@@ -1,0 +1,85 @@
+{
+  "id": "o-semeador",
+  "ordem": 1,
+  "trilha": {
+    "id": "trilha-01-essenciais",
+    "ordem": 1,
+    "nome": "Trilha Inicial — Essenciais para Edificação"
+  },
+  "titulo": "O Semeador",
+  "forma": "narrativa",
+  "evangelho": "Mateus",
+  "capitulo": "Mt 13",
+  "referenciaCompleta": "Mt 13:1-23",
+  "paralelos": [
+    "Mc 4:1-20",
+    "Lc 8:4-15"
+  ],
+  "linkBiblia": "https://www.bible.com/pt/bible/1608/MAT.13.ARA",
+  "buscandoRevelacao": {
+    "instrucao": "Leia Mateus 13:1-23 na sua Bíblia (ARA) antes de abrir os blocos abaixo.",
+    "perguntas": [
+      "A semente muda de um terreno para outro, ou o que muda é a condição de quem a ouve?",
+      "Quais cuidados e distrações da semana atual têm disputado espaço com a Palavra no seu coração?"
+    ]
+  },
+  "enredoEm1Minuto": "Um semeador sai a lançar sua semente, que cai em quatro solos distintos: à beira do caminho (onde as aves a comem), em solo pedregoso (onde brota depressa mas seca sem raiz), entre espinhos (onde é sufocada) e em boa terra. Só a boa terra produz fruto abundante — a cem, a sessenta e a trinta por um. Depois Jesus explica que a semente é a palavra do Reino e os solos retratam as diferentes respostas do coração humano.",
+  "ancora": {
+    "pergunta": "Por que a mesma palavra de Jesus produz resultados tão diferentes nas pessoas?",
+    "resposta": "Porque o fruto não depende de trocar a semente, mas do coração que ouve, compreende e guarda a Palavra.",
+    "versiculos": [
+      {
+        "referencia": "Mt 13:23 (ARA, SBB)",
+        "texto": "Mas o que foi semeado em boa terra é o que ouve a palavra e a compreende; este frutifica e produz a cem, a sessenta e a trinta por um."
+      }
+    ]
+  },
+  "kerigma": "A Palavra do Reino tem poder real de dar vida e fruto abundante por si mesma; Deus não espera que fabriquemos um método genial, mas semeia com generosidade para todos os terrenos.",
+  "didake": "Semear a Palavra com fidelidade e constância sem desistir na primeira rejeição, e vigiar o próprio coração para arrancar as pressões e distrações que sufocam o que ouvimos.",
+  "cenaPista": "Um homem lança grãos em quatro tipos de chão — caminho, pedras, espinhos e boa terra — e apenas no último a colheita se multiplica.",
+  "situacoesDeConversa": [
+    {
+      "id": "o-semeador-rejeicao-evangelismo",
+      "areaDaVida": "Igreja e Missão",
+      "areaSlug": "igreja-e-missao",
+      "dores": [
+        "desanimo",
+        "rejeicao",
+        "evangelismo",
+        "fruto",
+        "cansaco"
+      ],
+      "falaDoIrmao": "Eu já conversei três vezes com o meu colega sobre Jesus, ele até ouve com educação, mas na hora do aperto fecha a porta. Estou achando que não levo jeito pra falar do evangelho.",
+      "porqueIlumina": "Retira o peso falso da culpa pelo solo alheio: até a semente perfeita lançada pelo próprio Jesus encontrou beira de caminho e pedregulho, mas Ele seguiu semeando.",
+      "ganchoComGraca": "Eu também me sinto assim quando a conversa não avança… Lembro da parábola do Semeador: o seu papel é lançar a semente com amor, ou também preparar o coração dele? O que te traria paz nisso hoje?",
+      "parabolasRelacionadas": [
+        "a-semente-que-cresce-secretamente",
+        "os-talentos"
+      ]
+    },
+    {
+      "id": "o-semeador-espinhos-correria",
+      "areaDaVida": "Velha e Nova Maneira de Viver",
+      "areaSlug": "velha-e-nova-maneira",
+      "dores": [
+        "ansiedade",
+        "correria",
+        "distracao",
+        "preocupacao",
+        "esfriamento"
+      ],
+      "falaDoIrmao": "Não estou em pecado grave nem briguei com Deus, mas ultimamente trabalho, pago conta, resolvo problema de casa… e quando vejo, passou a semana toda sem a Palavra me tocar.",
+      "porqueIlumina": "Os espinhos não são necessariamente pecados escandalosos, mas os cuidados do mundo que abafam discretamente a semente já plantada no coração.",
+      "ganchoComGraca": "Que bom que você percebeu isso cedo! Sabe aquela parte dos espinhos no Semeador? Eles não matam de uma vez, vão sufocando devagar. Qual cuidado desta semana está mais alto que a voz de Jesus aí?",
+      "parabolasRelacionadas": [
+        "a-videira-verdadeira",
+        "o-rico-insensato"
+      ]
+    }
+  ],
+  "ganchosComGraca": [
+    "Na parábola do Semeador, Jesus não culpou a semente quando não brotou. Será que não estamos exigindo de nós um papel que só o Espírito faz?",
+    "Às vezes o que mais nos atrapalha não é rebeldia, é um coração cheio de espinhos da semana. O que você acha que podemos tirar da frente juntos?"
+  ],
+  "cuidadoPastoral": "Não use os solos como rótulo definitivo sobre um irmão ('ele é solo pedregoso, não tem jeito'). Uma pessoa pode passar por fases de espinhos ou dureza e depois ter o coração arado pela graça de Deus."
+}

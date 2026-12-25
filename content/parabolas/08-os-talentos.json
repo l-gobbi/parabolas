@@ -1,0 +1,84 @@
+{
+  "id": "os-talentos",
+  "ordem": 8,
+  "trilha": {
+    "id": "trilha-01-essenciais",
+    "ordem": 1,
+    "nome": "Trilha Inicial — Essenciais para Edificação"
+  },
+  "titulo": "Os Talentos",
+  "forma": "narrativa",
+  "evangelho": "Mateus",
+  "capitulo": "Mt 25",
+  "referenciaCompleta": "Mt 25:14-30",
+  "paralelos": [
+    "Lc 19:11-27"
+  ],
+  "linkBiblia": "https://www.bible.com/pt/bible/1608/MAT.25.ARA",
+  "buscandoRevelacao": {
+    "instrucao": "Leia Mateus 25:14-30 na sua Bíblia (ARA) antes de abrir os blocos abaixo.",
+    "perguntas": [
+      "O senhor elogiou mais o servo de cinco talentos ou o de dois talentos? Repare nas palavras exatas usadas para os dois.",
+      "Qual foi a imagem que o terceiro servo tinha do seu senhor — e como isso fez ele enterrar o talento?"
+    ]
+  },
+  "enredoEm1Minuto": "Antes de viajar, um homem confia seus bens a três servos segundo a capacidade de cada um: cinco, dois e um talento. Os dois primeiros negociam e dobram o que receberam; ao voltar, ambos ouvem o mesmo elogio: 'muito bem, servo bom e fiel… entra no gozo do teu senhor'. O terceiro, dizendo ter medo de um senhor severo, enterra o único talento e devolve intacto, sendo repreendido por sua negligência.",
+  "ancora": {
+    "pergunta": "O que o Senhor mais valoriza no serviço de cada discípulo?",
+    "resposta": "Não a quantidade comparada com a dos outros, mas a fidelidade em pôr em prática o que Ele confiou.",
+    "versiculos": [
+      {
+        "referencia": "Mt 25:21 (ARA, SBB)",
+        "texto": "Muito bem, servo bom e fiel; foste fiel no pouco, sobre o muito te colocarei; entra no gozo do teu senhor."
+      }
+    ]
+  },
+  "kerigma": "O Senhor é generoso e confia a cada filho algo precioso — Sua própria vida, Palavra e dons — convidando-nos a entrar na alegria Dele, não na escravidão do medo.",
+  "didake": "Não enterrar dons, tempo ou oportunidades por comparação ou medo de errar, mas servir fielmente com o que Deus já colocou em nossas mãos hoje.",
+  "cenaPista": "Um senhor distribui cinco, dois e um talento antes de viajar; na volta, dois multiplicam e ouvem o mesmo elogio, enquanto o terceiro desenterra sua única moeda intacta.",
+  "situacoesDeConversa": [
+    {
+      "id": "talentos-comparacao-servico",
+      "areaDaVida": "Igreja e Missão",
+      "areaSlug": "igreja-e-missao",
+      "dores": [
+        "comparacao",
+        "inseguranca",
+        "omissao",
+        "servico",
+        "dons"
+      ],
+      "falaDoIrmao": "Eu não sei falar bem em público nem ensinar no grupo como o pessoal mais antigo. O pouco que sei fazer parece tão pequeno que acabo nem participando.",
+      "porqueIlumina": "O servo de dois talentos recebeu exatamente o mesmo elogio do de cinco: o Senhor não compara volume, celebra fidelidade com o que Ele confiou.",
+      "ganchoComGraca": "Eu admiro sua humildade, mas lembro de Mateus 25: o senhor não pediu pro de dois talentos virar um de cinco — disse pros dois a mesma frase de alegria! Qual é o 'talento' simples que já está na sua mão nesta semana?",
+      "parabolasRelacionadas": [
+        "o-semeador",
+        "o-bom-samaritano"
+      ]
+    },
+    {
+      "id": "talentos-paralisia-medo",
+      "areaDaVida": "Trabalho e Economia",
+      "areaSlug": "trabalho-e-economia",
+      "dores": [
+        "medo",
+        "paralisia",
+        "erro",
+        "culpa",
+        "inseguranca"
+      ],
+      "falaDoIrmao": "Tenho uma oportunidade boa de servir e até empreender melhor no trabalho, mas travo só de pensar em errar e decepcionar Deus. Prefiro ficar no seguro.",
+      "porqueIlumina": "Expõe a raiz escondida do medo paralisante: o terceiro servo enterrou o talento porque enxergava o senhor como alguém duro e mesquinho, não como quem convida para o gozo.",
+      "ganchoComGraca": "Dá medo mesmo dar o próximo passo… Só me chama atenção em Mateus 25 que o servo que enterrou o talento estava com uma visão dura demais do senhor. Como você acha que Jesus realmente te olha quando você tenta acertar e às vezes erra?",
+      "parabolasRelacionadas": [
+        "o-filho-prodigo",
+        "o-bom-pastor"
+      ]
+    }
+  ],
+  "ganchosComGraca": [
+    "Na parábola dos Talentos, a recompensa final não foi mais cobrança — foi 'entra no gozo do teu senhor'. Como isso muda o jeito de servirmos?",
+    "Um talento já é uma quantia imensa! O que Deus já confiou na sua mão hoje que merece sair debaixo da terra?"
+  ],
+  "cuidadoPastoral": "Cuidado para não usar esta parábola para pressionar irmãos exaustos a fazer ainda mais tarefas ativistas. O foco é fidelidade alegre e confiança no caráter do Senhor, não produtividade ansiosa."
+}

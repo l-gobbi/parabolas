@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('parabolas-color-scheme');
+        if (saved === 'dark' || saved === 'light') {
+          document.querySelector('meta[name="color-scheme"]').content = saved;
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <title>Parábolas para Edificação</title>
+  <meta name="description" content="Estudo e memória ativa das parábolas de Jesus nos Evangelhos para lembrar no meio da conversa e edificar os irmãos com graça.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#conversa" class="brand-title">Parábolas para Edificação</a>
+        <p class="brand-subtitle">Lembrar no meio da conversa para edificar com graça</p>
+      </div>
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="btn-icon" aria-label="Alternar para modo escuro" aria-pressed="false">
+          <span class="theme-icon-dark" aria-hidden="true">🌙</span>
+          <span class="theme-icon-light" aria-hidden="true">☀️</span>
+          <span class="theme-label-dark">Escuro</span>
+          <span class="theme-label-light">Claro</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="site-nav" aria-label="Navegação principal">
+      <div class="container nav-inner">
+        <a href="#conversa" class="nav-link" data-route="conversa" aria-current="page">Para uma Conversa</a>
+        <a href="#estudo" class="nav-link" data-route="estudo">Estudo da Trilha</a>
+        <a href="#treino" class="nav-link" data-route="treino">Treino de Conversa</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal" class="container main-content" tabindex="-1">
+    <section id="view-conversa" class="view" aria-labelledby="titulo-conversa">
+      <div class="view-intro">
+        <h1 id="titulo-conversa">Para uma Conversa</h1>
+        <p class="lead">Busque por uma dor, tema ou fala real e chegue direto à Âncora, ao Gancho com Graça e ao Cuidado Pastoral.</p>
+      </div>
+
+      <div class="search-panel">
+        <label class="sr-only" for="busca-conversa">Buscar situação, dor ou parábola</label>
+        <input
+          id="busca-conversa"
+          class="search-input"
+          type="search"
+          placeholder="Ex.: desânimo, perdão, ansiedade, oração, dinheiro…"
+          autocomplete="off"
+        >
+
+        <div class="filter-group">
+          <span class="filter-label">Dores rápidas</span>
+          <div id="chips-dores" class="chip-row" aria-label="Filtrar por dores comuns"></div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Área da Vida</span>
+          <div id="chips-areas-conversa" class="chip-row" aria-label="Filtrar por área da vida"></div>
+        </div>
+
+        <div class="filter-row-bottom">
+          <div class="forma-filter" role="group" aria-label="Filtrar por forma literária">
+            <button type="button" class="pill-btn is-active" data-forma-conversa="todas">Todas</button>
+            <button type="button" class="pill-btn" data-forma-conversa="narrativa">Narrativas</button>
+            <button type="button" class="pill-btn" data-forma-conversa="figura">Figuras (João)</button>
+          </div>
+          <button type="button" id="limpar-filtros-conversa" class="link-btn" hidden>Limpar filtros</button>
+        </div>
+      </div>
+
+      <p id="contagem-conversa" class="result-count" aria-live="polite"></p>
+      <div id="lista-conversa" class="cards-stack"></div>
+    </section>
+
+    <section id="view-estudo" class="view" aria-labelledby="titulo-estudo" hidden>
+      <div id="estudo-lista-container">
+        <div class="view-intro">
+          <h1 id="titulo-estudo">Estudo da Trilha</h1>
+          <p class="lead" id="trilha-subtitulo">Trilha Inicial — Essenciais para Edificação. Comece lendo a passagem na Bíblia (Buscando Revelação) antes de abrir os apoios.</p>
+        </div>
+
+        <div id="resumo-progresso" class="progress-summary" aria-label="Resumo do seu progresso"></div>
+
+        <div class="filter-group">
+          <span class="filter-label">Filtrar por estágio</span>
+          <div id="chips-estagio" class="chip-row"></div>
+        </div>
+
+        <div id="lista-trilha" class="trilha-grid"></div>
+      </div>
+
+      <div id="estudo-detalhe-container" hidden></div>
+    </section>
+
+    <section id="view-treino" class="view" aria-labelledby="titulo-treino" hidden>
+      <div class="view-intro">
+        <h1 id="titulo-treino">Treino de Conversa</h1>
+        <p class="lead">Pratique lembrar a parábola certa a partir de falas reais de irmãos e revele a resposta em etapas.</p>
+      </div>
+
+      <div class="search-panel treino-controls">
+        <div class="treino-selects">
+          <div class="field-wrap">
+            <label for="treino-area">Área da Vida</label>
+            <select id="treino-area" class="select-input"></select>
+          </div>
+          <div class="field-wrap">
+            <label for="treino-forma">Forma</label>
+            <select id="treino-forma" class="select-input">
+              <option value="todas">Todas (Sinóticos e João)</option>
+              <option value="narrativa">Narrativas (Sinóticos)</option>
+              <option value="figura">Figuras (João)</option>
+            </select>
+          </div>
+        </div>
+
+        <label class="checkbox-row">
+          <input type="checkbox" id="treino-priorizar">
+          <span>Priorizar parábolas que ainda não estão <strong>Prontas para edificar</strong></span>
+        </label>
+      </div>
+
+      <div class="treino-meta">
+        <span id="treino-contador" class="result-count" aria-live="polite"></span>
+        <button type="button" id="treino-embaralhar" class="link-btn">Embaralhar novamente</button>
+      </div>
+
+      <div id="treino-palco"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-card">
+        <h2>Repetição espaçada no Anki</h2>
+        <p>O App Web foca em estudo, consulta rápida e treino livre. Para fixar memória de longo prazo, importe o deck gerado desta mesma base no Anki.</p>
+        <div class="footer-actions">
+          <a href="downloads/parabolas.apkg" download="parabolas.apkg" class="btn-primary">Baixar Deck Anki (.apkg)</a>
+        </div>
+        <details class="footer-details">
+          <summary>Como importar ou atualizar sem perder histórico</summary>
+          <p>No <strong>Anki Desktop</strong>, use <em>Arquivo → Importar</em> e escolha <code>parabolas.apkg</code>. No <strong>AnkiDroid</strong>, toque em <code>+</code> → <em>Importar</em>. Quando novas parábolas forem adicionadas, basta reimportar o novo arquivo: os IDs das notas são estáveis, então seu progresso de revisão é preservado.</p>
+        </details>
+      </div>
+
+      <div class="footer-card">
+        <h2>Seu progresso e notas locais</h2>
+        <p>Seus estágios de prática e anotações pessoais ficam salvos apenas neste navegador (sem login nem servidor).</p>
+        <div class="footer-actions">
+          <button type="button" id="btn-exportar-backup" class="btn-secondary">Exportar backup (JSON)</button>
+          <button type="button" id="btn-importar-backup" class="btn-secondary">Importar backup (JSON)</button>
+          <input type="file" id="input-importar-backup" accept="application/json,.json" hidden>
+        </div>
+        <p id="status-backup" class="backup-status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="container footer-legal">
+      <p>Versículos-âncora citados da <strong>Almeida Revista e Atualizada (ARA)</strong>, Sociedade Bíblica do Brasil (SBB). Para leitura integral, cada estudo aponta diretamente para a passagem completa no Bible.com.</p>
+    </div>
+  </footer>
+
+  <script src="data/parabolas.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

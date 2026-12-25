@@ -1,0 +1,84 @@
+{
+  "id": "a-casa-sobre-a-rocha",
+  "ordem": 9,
+  "trilha": {
+    "id": "trilha-01-essenciais",
+    "ordem": 1,
+    "nome": "Trilha Inicial — Essenciais para Edificação"
+  },
+  "titulo": "A Casa sobre a Rocha",
+  "forma": "narrativa",
+  "evangelho": "Mateus",
+  "capitulo": "Mt 7",
+  "referenciaCompleta": "Mt 7:24-27",
+  "paralelos": [
+    "Lc 6:47-49"
+  ],
+  "linkBiblia": "https://www.bible.com/pt/bible/1608/MAT.7.ARA",
+  "buscandoRevelacao": {
+    "instrucao": "Leia Mateus 7:24-27 na sua Bíblia (ARA) antes de abrir os blocos abaixo.",
+    "perguntas": [
+      "As duas casas enfrentaram a mesma tempestade — qual foi a única diferença entre o prudente e o insensato?",
+      "Qual palavra de Jesus você já ouviu e entendeu bem, mas tem adiado colocar em prática?"
+    ]
+  },
+  "enredoEm1Minuto": "Ao encerrar o Sermão do Monte, Jesus compara dois construtores: o prudente ouve Suas palavras e as pratica, como quem edifica a casa sobre a rocha; o insensato apenas ouve e não pratica, como quem constrói sobre a areia. Em ambas as casas caem as mesmas chuvas, transbordam os rios e sopram os ventos — mas apenas a firmada na rocha permanece de pé.",
+  "ancora": {
+    "pergunta": "Qual é a diferença entre quem permanece firme na tempestade e quem desmorona?",
+    "resposta": "Não é evitar a tempestade nem só ouvir bons ensinos, mas ouvir e praticar de fato as palavras de Jesus.",
+    "versiculos": [
+      {
+        "referencia": "Mt 7:24-25 (ARA, SBB)",
+        "texto": "Todo aquele, pois, que ouve estas minhas palavras e as pratica será comparado a um homem prudente que edificou a sua casa sobre a rocha; e caiu a chuva, transbordaram os rios, sopraram os ventos e deram com ímpeto contra aquela casa, que não caiu, porque fora edificada sobre a rocha."
+      }
+    ]
+  },
+  "kerigma": "As palavras de Cristo são uma rocha firme e confiável: a vida edificada sobre a obediência a Ele resiste até quando chuvas, ventos e rios chegam sem aviso.",
+  "didake": "Sair da posição de ouvinte passivo e dar passos pequenos e reais de obediência imediata no que Jesus já mostrou — em casa, na fala e nas decisões.",
+  "cenaPista": "Duas casas sofrem a mesma enchente e ventania: uma fica de pé porque foi construída sobre a rocha; a outra desaba completamente sobre a areia.",
+  "situacoesDeConversa": [
+    {
+      "id": "casa-rocha-teoria-sem-pratica",
+      "areaDaVida": "Velha e Nova Maneira de Viver",
+      "areaSlug": "velha-e-nova-maneira",
+      "dores": [
+        "teoria",
+        "obediencia",
+        "procrastinacao",
+        "incoerencia",
+        "estagnacao"
+      ],
+      "falaDoIrmao": "Eu já ouvi um monte de estudo, concordo com tudo na Bíblia, faço anotação… mas na prática, quando chega a segunda-feira, vivo quase do mesmo jeito de antes.",
+      "porqueIlumina": "Mostra que o perigo do insensato não é ignorância bíblica — ele também ouviu tudo! A diferença entre areia e rocha está no verbo 'praticar'.",
+      "ganchoComGraca": "Acontece demais com todos nós — informação demais dá sensação de crescimento. Lembro da casa sobre a rocha: os dois ouviram o mesmo sermão! Se você escolhesse só UMA coisinha pequena que já sabe, qual seria o primeiro passo hoje?",
+      "parabolasRelacionadas": [
+        "o-semeador",
+        "os-talentos"
+      ]
+    },
+    {
+      "id": "casa-rocha-crise-familia",
+      "areaDaVida": "Família",
+      "areaSlug": "familia",
+      "dores": [
+        "crise",
+        "familia",
+        "tempestade",
+        "medo",
+        "fundamento"
+      ],
+      "falaDoIrmao": "Quando veio essa crise no casamento e no emprego ao mesmo tempo, achei que nossa casa ia desabar. Só agora vi que Deus está nos sustentando nas coisas simples que decidimos obedecer.",
+      "porqueIlumina": "Confirma com consolo que a obediência fiel não impede a chuva, mas constrói silenciosamente um alicerce que segura a casa quando o vento aperta.",
+      "ganchoComGraca": "Que alívio ver Deus segurando vocês! Mateus 7 lembra que até a casa na rocha pega chuva e vento forte, mas não cai. O que você sente que tem sido a 'rocha' mais clara para vocês nessa fase?",
+      "parabolasRelacionadas": [
+        "o-bom-pastor",
+        "a-semente-que-cresce-secretamente"
+      ]
+    }
+  ],
+  "ganchosComGraca": [
+    "Na parábola de Mateus 7, os dois ouviram as mesmas palavras e pegaram a mesma tempestade — o que mudou foi cavar fundo na prática.",
+    "Em vez de tentar entender dez verdades novas hoje, qual é uma palavra de Jesus que podemos viver juntos nesta semana?"
+  ],
+  "cuidadoPastoral": "Nunca diga a um irmão que está sofrendo uma tragédia 'sua casa caiu porque você não obedeceu'. Jesus não ensina que a vida na rocha é livre de dor — Ele ensina que ela permanece de pé nela."
+}

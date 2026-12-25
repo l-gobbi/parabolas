@@ -1,0 +1,86 @@
+{
+  "id": "o-amigo-importuno",
+  "ordem": 7,
+  "trilha": {
+    "id": "trilha-01-essenciais",
+    "ordem": 1,
+    "nome": "Trilha Inicial — Essenciais para Edificação"
+  },
+  "titulo": "O Amigo Importuno",
+  "forma": "narrativa",
+  "evangelho": "Lucas",
+  "capitulo": "Lc 11",
+  "referenciaCompleta": "Lc 11:5-13",
+  "paralelos": [],
+  "linkBiblia": "https://www.bible.com/pt/bible/1608/LUK.11.ARA",
+  "buscandoRevelacao": {
+    "instrucao": "Leia Lucas 11:5-13 na sua Bíblia (ARA) antes de abrir os blocos abaixo.",
+    "perguntas": [
+      "Se até um vizinho relutante à meia-noite levanta e dá o pão, o que Jesus está ensinando sobre o caráter do Pai celestial?",
+      "De onde veio o pão que o anfitrião ofereceu ao viajante que chegou de surpresa?"
+    ]
+  },
+  "enredoEm1Minuto": "Um homem recebe um amigo viajante no meio da noite e não tem pão para lhe oferecer. Ele bate à porta do vizinho pedindo três pães emprestados; mesmo relutando porque a casa já está deitada, o vizinho acaba se levantando e dando tudo o que precisa pela insistência. Jesus usa esse contraste para ensinar a pedir, buscar e bater com ousadia ao Pai, que dá o Espírito Santo com alegria aos que Lhe pedem.",
+  "ancora": {
+    "pergunta": "Por que podemos perseverar em oração sem medo de incomodar a Deus?",
+    "resposta": "Porque Deus não é um vizinho mal-humorado, mas um Pai bom que se alegra em atender e dar o Espírito Santo aos filhos que pedem com confiança.",
+    "versiculos": [
+      {
+        "referencia": "Lc 11:9 (ARA, SBB)",
+        "texto": "Pedi, e dar-se-vos-á; buscai, e achareis; batei, e abrir-se-vos-á."
+      },
+      {
+        "referencia": "Lc 11:13 (ARA, SBB)",
+        "texto": "Quanto mais o Pai celestial dará o Espírito Santo àqueles que lho pedirem?"
+      }
+    ]
+  },
+  "kerigma": "O Pai nunca está de má vontade atrás de uma porta trancada. Ele é infinitamente mais generoso que um vizinho relutante e deseja dar a Si mesmo — o Espírito Santo — a quem Lhe pede.",
+  "didake": "Perseverar em oração com liberdade de filho e, quando não tivermos recursos para ajudar um irmão, ir bater primeiro à porta do Pai em vez de fechar a nossa.",
+  "cenaPista": "À meia-noite, alguém sem comida para receber um viajante bate insistentemente à porta do vizinho até conseguir três pães emprestados.",
+  "situacoesDeConversa": [
+    {
+      "id": "amigo-importuno-cansaco-oracao",
+      "areaDaVida": "Relacionamento com Deus",
+      "areaSlug": "relacionamento-com-deus",
+      "dores": [
+        "oracao",
+        "cansaco",
+        "espera",
+        "desanimo",
+        "silencio"
+      ],
+      "falaDoIrmao": "Eu já orei tanto pela conversão do meu irmão… agora às vezes paro porque parece que estou só repetindo a mesma coisa e incomodando Deus.",
+      "porqueIlumina": "Destrói a mentira de que insistir em oração irrita o Pai: Jesus elogia a persistência descarada porque ela confia na bondade de quem atende.",
+      "ganchoComGraca": "Eu sei como pesa orar muito tempo sem ver resposta. Mas na história do amigo à meia-noite em Lucas 11, Jesus mostrou que Deus não é aquele vizinho reclamando do sono — Ele é um Pai que ama dar pão. Quer bater nessa porta de novo comigo agora?",
+      "parabolasRelacionadas": [
+        "a-semente-que-cresce-secretamente",
+        "o-fariseu-e-o-publicano"
+      ]
+    },
+    {
+      "id": "amigo-importuno-sem-pao-ajudar",
+      "areaDaVida": "Igreja e Missão",
+      "areaSlug": "igreja-e-missao",
+      "dores": [
+        "insuficiencia",
+        "medo",
+        "discipulado",
+        "companheirismo",
+        "espirito"
+      ],
+      "falaDoIrmao": "Um companheiro veio desabafar um problema enorme comigo e eu travei. Não sou pastor nem sei dar conselho profundo… me senti completamente vazio pra ajudar.",
+      "porqueIlumina": "O amigo da parábola também estava sem pão em casa — a sabedoria dele foi saber em qual porta bater para receber e repartir.",
+      "ganchoComGraca": "Que bom que você se sentiu sem pão próprio — é exatamente aí que começa Lucas 11! O anfitrião não tinha nada em casa, mas bateu no Pai e serviu o amigo. O que a gente pode pedir juntos pro Espírito dar nessa conversa?",
+      "parabolasRelacionadas": [
+        "a-videira-verdadeira",
+        "o-bom-samaritano"
+      ]
+    }
+  ],
+  "ganchosComGraca": [
+    "Na parábola de Lucas 11, Deus é apresentado por contraste: se até um vizinho com sono abre a porta, imagina o coração do nosso Pai!",
+    "Quando não temos 'pão' pra oferecer a um irmão, não precisamos fingir que temos — podemos bater juntos na porta do Pai."
+  ],
+  "cuidadoPastoral": "Perseverança não é tentar convencer um Deus resistente por mérito ou repetição mecânica. Não trate uma oração ainda sem resposta como 'falta de fé ou de insistência suficiente' do irmão."
+}
